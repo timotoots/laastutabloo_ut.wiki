@@ -32,9 +32,9 @@ A task is assigned to an issue, which is considered DONE when the issue is close
 The issue is closed by the member of the team who is testing the commit.
 
 # Scope
-As we are a 3-man group, the scope is not very well-defined and will depend on the difficulty of task ahead.  
+As we are a 3-man group, the scope is not very well-defined and will depend on the difficulty of the task ahead.  
 As of now, our estimations about the **2nd iteration** can be seen here:  
-(link for 2nd iter)  
+[2nd iteration](https://github.com/timotoots/laastutabloo/wiki/2nd-iteration)  
 
 # Communication means
 The communication with the client and the internal communication is done through Slack. Meetings with the clients are done regularly to discuss current state of the project
