@@ -6,7 +6,7 @@
 
 20.09
 
-* Duration 1h 45min
+* Duration: ~1h 45min
 * Attendees: Timo Toots, Andri, Bruno, Sander
 * Discussed the specifics of our scope
 * Found the most important datasets
