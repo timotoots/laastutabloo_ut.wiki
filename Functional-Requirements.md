@@ -8,7 +8,7 @@
 * All of the data should contain a note on how often it is updated online.
 
 ## Filters:
-* The information must be filterable by different variables. 
+* The information must be filterable by different variables such as time, location, original dataset, etc.
 * Datasets should contain unique identities as well as similarities to be both extinguishable as well as comparable.
 
 ## Locations:
