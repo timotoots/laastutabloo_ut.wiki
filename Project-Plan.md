@@ -1,11 +1,11 @@
 # Roles in Project
 In this project, the clients are also working on the project and the students are an addition to the team.
 
-## Clients
+_Clients_
 **Timo Toots** Frontend developer  
 **Mou** - Backend developer  
 
-## Students
+_Students_
 **Bruno** - Backend developer  
 **Andri** - Backend developer  
 **Sander** - Backend developer  
@@ -21,7 +21,7 @@ In this project, the clients are also working on the project and the students ar
 
 **How do you gather feedback from the customer and/or end users.**
 
-**What is the definition of DONE on a task **
+**What is the definition of DONE on a task**
 
 # Scope
 
