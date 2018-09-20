@@ -10,10 +10,10 @@ Both the shingle display as well as the online version use the same open data AP
 There are two different users to the project. For our scope the main users are the hosts of the artpiece. These workers will translate the raw data to displayable versions for
 the artpiece. The project contains a voting app which is outside of our scope. The users of the app are the visitors of the museum who can vote on various values.
 
-## Project Plan
+## [Project Plan](https://github.com/timotoots/laastutabloo/wiki/Project-Plan)
 
-## Functional requirements
+## [Functional requirements](https://github.com/timotoots/laastutabloo/wiki/Functional-Requirements)
 
-## Non-functional requirements
+## [Non-functional requirements](https://github.com/timotoots/laastutabloo/wiki/Non-Functional-Requirements)
 
 ## [Specifications](https://github.com/timotoots/laastutabloo/wiki/Specifications)
