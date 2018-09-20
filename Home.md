@@ -1,1 +1,11 @@
-Laastutabloo
+# Laastutabloo
+
+This is a project for the "software project" course at University of Tartu.
+
+The team is made of three students:
+* Andri Parvelo
+* Sander Mikelsaar
+* Bruno Produit
+
+The project was proposed by Timo Toots in the context of an artpiece to be displayed at the Estonian National Museum.
+
