@@ -1,1 +1,16 @@
-Welcome to the laastutabloo wiki!
+# Laastutablo
+## Why
+
+## Who
+
+## What
+
+## Roles in project
+
+## Functional requirements
+
+## Non-functional requirements
+
+# Plan
+
+# Misc
