@@ -1,4 +1,4 @@
-# Laastutablo
+# About
 ## Why
 
 ## Who
@@ -10,6 +10,8 @@
 ## Functional requirements
 
 ## Non-functional requirements
+
+## Scope
 
 # Plan
 
