@@ -16,4 +16,4 @@ the artpiece. The project contains a voting app which is outside of our scope. T
 
 ## Non-functional requirements
 
-## Specifications
+## [Specifications](https://github.com/timotoots/laastutabloo/wiki/Specifications)
