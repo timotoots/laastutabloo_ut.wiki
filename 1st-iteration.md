@@ -16,8 +16,4 @@ the artpiece. The project contains a voting app which is outside of our scope. T
 
 ## Non-functional requirements
 
-## Specification
-
-# Plan
-
-# Misc
+## Specifications
