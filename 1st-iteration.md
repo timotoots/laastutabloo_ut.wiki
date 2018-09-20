@@ -1,5 +1,8 @@
 # Project vision
 
+Deadline: 19th of September 2016
+
+
 The objective of the shingle display is to make use of the open data portal, making it accessible and easily readable. Laastutabloo is an interactive artistic installation to be displayed
 in the lobby of the Estonian National Museum (ERM). This will be accompanied with an online version to be used in local public building spaces and local goverment institutions.
 Both the shingle display as well as the online version use the same open data API (ODA).
