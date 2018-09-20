@@ -1,1 +1,1 @@
-doc
+[Architecture](https://github.com/timotoots/laastutabloo/blob/master/laastudata_diagram_v1_A3.pdf)
