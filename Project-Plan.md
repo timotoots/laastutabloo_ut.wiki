@@ -2,10 +2,12 @@
 In this project, the clients are also working on the project and the students are an addition to the team.
 
 _Clients_
+
 **Timo Toots** Frontend developer  
 **Mou** - Backend developer  
 
 _Students_
+
 **Bruno** - Backend developer  
 **Andri** - Backend developer  
 **Sander** - Backend developer  
