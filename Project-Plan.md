@@ -6,9 +6,9 @@ _Clients_
 * **Mou** - Backend developer  
 
 _Students_
-* **Bruno** - Backend developer  
-* **Andri** - Backend developer  
-* **Sander** - Backend developer  
+* **Bruno** - Backend developer, outgoing data
+* **Andri** - Backend developer, filtering data
+* **Sander** - Backend developer, incoming data
 
 # Work Progress
 **How and using what materials the customer is going to understand what you are going to build**  
