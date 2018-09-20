@@ -1,8 +1,8 @@
 13.09
 
-* 
-* 
-* 
+* Duration ~60 min
+* Attendees: Timo Toots, Mou, Andri, Bruno, Sander
+This was the first meeting with the client, so the main topic was the understanding of the project itself and the needs of the client. 
 
 20.09
 
