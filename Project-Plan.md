@@ -1,10 +1,10 @@
 # Roles in Project
-**Timo Toots** Client, Frontend developer
-**Mou** Backend developer
-
-**Bruno** Backend developer
-**Andri** Backend developer
-**Sander** Backend developer
+**Timo Toots** Client, Frontend developer  
+**Mou** Backend developer  
+  
+**Bruno** Backend developer  
+**Andri** Backend developer  
+**Sander** Backend developer  
 
 # Work Progress
 
