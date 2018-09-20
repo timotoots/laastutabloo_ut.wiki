@@ -1,7 +1,11 @@
 # Roles in Project
-**Timo Toots** - Client, Frontend developer  
+In this project, the clients are also working on the project and the students are an addition to the team.
+
+## Clients
+**Timo Toots** Frontend developer  
 **Mou** - Backend developer  
-  
+
+## Students
 **Bruno** - Backend developer  
 **Andri** - Backend developer  
 **Sander** - Backend developer  
