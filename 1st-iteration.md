@@ -15,5 +15,3 @@ the artpiece. The project contains a voting app which is outside of our scope. T
 ## [Functional requirements](https://github.com/timotoots/laastutabloo/wiki/Functional-Requirements)
 
 ## [Non-functional requirements](https://github.com/timotoots/laastutabloo/wiki/Non-Functional-Requirements)
-
-## [Specifications](https://github.com/timotoots/laastutabloo/wiki/Specifications)
