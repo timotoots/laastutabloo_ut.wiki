@@ -1,6 +1,7 @@
 # Project vision
 
 Deadline: 24th of September 2018
+
 Milestone: https://github.com/timotoots/laastutabloo/milestone/1
 
 The objective of the shingle display is to make use of the open data portal, making it accessible and easily readable. Laastutabloo is an interactive artistic installation to be displayed
