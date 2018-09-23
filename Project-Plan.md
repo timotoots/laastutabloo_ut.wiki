@@ -32,7 +32,14 @@ A task is assigned to an issue, which is considered DONE when the issue is close
 The issue is closed by the member of the team who is testing the commit.
 
 # Scope
-As we are a 3-man group, the scope is not very well-defined and will depend on the difficulty of the task ahead.  
+As we are a 3-man group, the scope is not very well-defined and will depend on the difficulty of the task ahead.
+As a scope, the high-level tasks to be done i the project are:
+1. Gather datasets from various sources and parse it
+2. Filter and standardize all gathered data
+3. Serve standardized data as a CKAN service with the CKAN API
+4. Create a textview to use with the API
+5. Help to create the WEB UI for the service
+
 As of now, our estimations about the **2nd iteration** can be seen here:  
 [2nd iteration](https://github.com/timotoots/laastutabloo/wiki/2nd-iteration)  
 
