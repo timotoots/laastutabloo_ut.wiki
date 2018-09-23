@@ -6,7 +6,11 @@ The end result will contain a lot of different data to be easily accessible by t
 4. It should be possible to update the data manually at any given time. [Data Update](https://github.com/timotoots/laastutabloo/labels/Data%20Update)
    * Upon viewing any dataset, the user can also see at what time the dataset was last updated, this helps the user understand if he/she would like to update the information. 
    * The user can update all of the datasets or a specific one through different commands. These commands may be entered through clicking a button.
-   * The user will receive a notification when the dataset is updated or if it failed to update for some reason.
+   * The command will query the webpage containing the dataset and try to receive any updated information, update any fields and refresh the dataset.
+   * After the update is finished the user will receive a notification. This notification contains details of one of three possible results:
+       1. The update was successful and notification displays which fields were changed, which were added or which were removed.
+       2. The update was successful, however no new info was received and no fields were changed.
+       3. The update was not successful, an error report is given and the last successfully updated list is shown.
 5. The information must be filterable by different variables such as time, location, original dataset, etc.
 6. Datasets should contain unique identities as well as similarities to be both extinguishable as well as comparable.
 7. The data should include the county, the city or parish, street and as well as any other additional specifications.
