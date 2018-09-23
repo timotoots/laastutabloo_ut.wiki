@@ -2,9 +2,10 @@ The end result will contain a lot of different data to be easily accessible by t
 
 1. All of the data must end up in a single format. 
 2. The data received from various online sites should be updated regularly. 
-3. It should be possible to update the data manually at any given time. 
-   * Upon viewing any dataset, the user can also see at what time the dataset was last updated. 
-   * The user can update all of the datasets or a specific one through different commands.
+3. It should be possible to update the data manually at any given time. [Data Update](https://github.com/timotoots/laastutabloo/labels/Data%20Update)
+   * Upon viewing any dataset, the user can also see at what time the dataset was last updated, this helps the user understand if he/she would like to update the information. 
+   * The user can update all of the datasets or a specific one through different commands. These commands may be entered through clicking a button.
+   * The user will receive a notification when the dataset is updated or if it failed to update for some reason.
 4. All of the data should contain a note on how often it is updated online.
 5. The information must be filterable by different variables such as time, location, original dataset, etc.
 6. Datasets should contain unique identities as well as similarities to be both extinguishable as well as comparable.
