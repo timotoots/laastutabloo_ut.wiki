@@ -11,6 +11,7 @@ The end result will contain a lot of different data to be easily accessible by t
        1. The update was successful and notification displays which fields were changed, which were added or which were removed.
        2. The update was successful, however no new info was received and no fields were changed.
        3. The update was not successful, an error report is given and the last successfully updated list is shown.
+   * If the update was successful, the new list will also include the new timestamp of the update.
 5. The information must be filterable by different variables such as time, location, original dataset, etc.
 6. Datasets should contain unique identities as well as similarities to be both extinguishable as well as comparable.
 7. The data should include the county, the city or parish, street and as well as any other additional specifications.
