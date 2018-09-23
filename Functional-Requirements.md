@@ -2,12 +2,15 @@ The end result will contain a lot of different data to be easily accessible by t
 
 1. All of the data must end up in a single format. 
 2. The data received from various online sites should be updated regularly. 
-3. It should be possible to update the data manually at any given time. [Data Update](https://github.com/timotoots/laastutabloo/labels/Data%20Update)
+3. All of the data should contain a note on how often it is updated online.
+4. It should be possible to update the data manually at any given time. [Data Update](https://github.com/timotoots/laastutabloo/labels/Data%20Update)
    * Upon viewing any dataset, the user can also see at what time the dataset was last updated, this helps the user understand if he/she would like to update the information. 
    * The user can update all of the datasets or a specific one through different commands. These commands may be entered through clicking a button.
    * The user will receive a notification when the dataset is updated or if it failed to update for some reason.
-4. All of the data should contain a note on how often it is updated online.
 5. The information must be filterable by different variables such as time, location, original dataset, etc.
 6. Datasets should contain unique identities as well as similarities to be both extinguishable as well as comparable.
-7. The data should include the county, the city or parish, street and as well as any other additional specifications. 
+7. The data should include the county, the city or parish, street and as well as any other additional specifications.
 8. If possible, the data should include the rough coordinates of the event with a 100 meter accuracy.
+   * Many of the datasets include detailed locations or even coordinates. This kind of information can be viewed on a map.
+   * [Example](https://raw.githubusercontent.com/timotoots/laastutabloo/master/Example_table.bmp): part of an important dataset shows the locations of crimes committed with various additional information as well as Estonian based X and Y coordinates.
+   * The user can place the events onto a map and see the events in different parts of Estonia as a way to better visualize the data. 
