@@ -33,7 +33,7 @@ The issue is closed by the member of the team who is testing the commit.
 
 # Scope
 As we are a 3-man group, the scope is not very well-defined and will depend on the difficulty of the task ahead.
-As a scope, the high-level tasks to be done i the project are:
+As a scope, the high-level tasks to be done in the project are:
 1. Gather datasets from various sources and parse it
 2. Filter and standardize all gathered data
 3. Serve standardized data as a CKAN service with the CKAN API
