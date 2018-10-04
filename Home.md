@@ -6,6 +6,7 @@ The team is made of three students:
 * Andri Parvelo
 * Sander Mikelsaar
 * Bruno Produit
+* Anton Žatkin
 
 The project was proposed by Timo Toots in the context of an artpiece to be displayed at the Estonian National Museum.
 
