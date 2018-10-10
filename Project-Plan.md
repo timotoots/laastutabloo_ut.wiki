@@ -9,6 +9,7 @@ _Students_
 * **Bruno** - Backend developer, outgoing data
 * **Andri** - Backend developer, filtering data
 * **Sander** - Backend developer, incoming data
+* **Anton** - Frontend developer, documentation
 
 # Work Progress
 **How and using what materials the customer is going to understand what you are going to build**  
@@ -38,7 +39,7 @@ In our current scope, the high-level tasks to be done in the project are:
 2. Filter and standardize all gathered data  (Andri 50h)
 3. Serve standardized data as a CKAN service with the CKAN API (Bruno 50h)  
 4. Create a textview to use with the API (Bruno 10h)
-5. Help to create the WEB UI for the service (30h)
+5. Help to create the WEB UI for the service (Anton 30h)
 
 As of now, more detailed estimations have only been made about the [**2nd iteration**](https://github.com/timotoots/laastutabloo/wiki/2nd-iteration)  
 
