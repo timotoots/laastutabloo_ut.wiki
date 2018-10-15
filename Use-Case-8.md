@@ -1,6 +1,7 @@
 **Preconditions**
 
-User is viewing a specific dataset
+* User is logged in and has sysadmin privileges
+* User is viewing a specific dataset
 
 **Primary actor**
 
