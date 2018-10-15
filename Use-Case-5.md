@@ -1,6 +1,6 @@
 **Description**
 
-User can choose to view specific locations of a dataset.
+User can choose to view specific locations of a dataset. (FR#9)
 
 **Preconditions**
 
