@@ -12,7 +12,7 @@ The end result will contain a lot of different data to be easily accessible by t
 6. Users should be able to create a subset of any dataset defined by one or more variables (such as time, location etc.). **(Querybuilder)**  
 7. The application should support saving and loading presets for creating the subsets (from FR. #6).  
 8. All data in the application should have standardized location information if at all possible.  
-9. Users should be able to easily select a town/county/area from which to display information. ([UC#5](https://github.com/timotoots/laastutabloo/wiki/Use-cases#uc-5-selecting-data-based-on-the-location) 
+9. Users should be able to easily select a town/county/area from which to display information. ([UC#5](https://github.com/timotoots/laastutabloo/wiki/Use-cases#uc-5-selecting-data-based-on-the-location))
 10. The application should support the creation of Textviews from datasets.  
   10.1 Users should be able to select/deselect/reorder columns from datasets to create Textviews.  
   10.2 Users should be able to add text (in addition to columns from datasets) to create Textviews.  
