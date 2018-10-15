@@ -1,7 +1,9 @@
 # 2nd Iteration
 Deadline: 15th of October 2018  
-[GitHub milestone](https://github.com/timotoots/laastutabloo/milestone/2)
 
+## Issues that have been assigned to the 2nd iteration can be seen in the [GitHub milestone](https://github.com/timotoots/laastutabloo/milestone/2)  
+
+### Initial estimates (from 1st iteration):  
 GitHub issue ID | Assignee | Estimated time
 ------------ | ------------- | -------------
 [#16 METADATA STORE setting](https://github.com/timotoots/laastutabloo/issues/16) | Sander | 6h
