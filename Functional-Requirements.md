@@ -9,7 +9,7 @@ The end result will contain a lot of different data to be easily accessible by t
 5. The application should relay information regarding an update:  
   5.1 In case of a successful update, the application should display a notification detailing the results of the update.  
   5.2 In case of an unsuccessful update, an error message is shown as a notification, detailing what went wrong, if possible.  
-6. Users should be able to create a subset of any dataset defined by one or more variables (such as time, location etc.). **(Querybuilder)**  
+6. Users should be able to create a subset of any dataset defined by one or more variables (such as time, location etc.). **(Querybuilder)** ([UC#6](https://github.com/timotoots/laastutabloo/wiki/Use-Case-6))  
 7. The application should support saving and loading presets for creating the subsets (from FR. #6).  
 8. All data in the application should have standardized location information if at all possible.  
 9. Users should be able to easily select a town/county/area from which to display information. ([UC#5](https://github.com/timotoots/laastutabloo/wiki/Use-Case-5))
