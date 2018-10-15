@@ -15,7 +15,7 @@ The project was proposed by Timo Toots in the context of an artpiece to be displ
   * [Project architecture](https://github.com/timotoots/laastutabloo/blob/master/laastudata_diagram_v1_A3.pdf)
   * [Continuous integration](https://travis-ci.com/timotoots/laastutabloo/builds)
   * [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2018_fall/uploads/Main/2018Laastutabloo.pdf)
-  * [Use cases](https://github.com/timotoots/laastutabloo/wiki/Use-cases)
+  * [Client meetings](https://github.com/timotoots/laastutabloo/wiki/Client-Meetings)
 
 * **1st iteration** - Deadline: 24th of September 2018
   * [Functional requirements](https://github.com/timotoots/laastutabloo/wiki/Functional-Requirements)
