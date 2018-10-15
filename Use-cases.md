@@ -41,3 +41,4 @@ User
 * Datasets not containing location-based information do not have these options.
 * The dropdown menu will suggest locations based on what the user types to the search bar.
 
+**[Tasks](https://github.com/timotoots/laastutabloo/issues?q=is%3Aopen+is%3Aissue+label%3ALocation)**
