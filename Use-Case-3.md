@@ -8,8 +8,7 @@ None
 **Primary actor**  
 User  
 
-**Main scenario**
-#### Adding Datasets  
+**Main scenario** 
 
 1. User clicks on the "Datasets" button in the toolbar  
 2. User clicks on the dataset they wish to see the update information about   
