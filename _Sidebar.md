@@ -13,4 +13,4 @@
   * [UC-6 Creating dataset subsets](https://github.com/timotoots/laastutabloo/wiki/Use-Case-6)
   * [UC-7 Saving and loading dataset subsets](https://github.com/timotoots/laastutabloo/wiki/Use-Case-7)
   * [UC-8 Creating textviews from datasets](https://github.com/timotoots/laastutabloo/wiki/Use-Case-8)
-  * [ UC-9 Saving and loading of presets for creating Textviews.](https://github.com/timotoots/laastutabloo/wiki/Use-Case-9)
+  * [UC-9 Saving and loading of presets for creating Textviews.](https://github.com/timotoots/laastutabloo/wiki/Use-Case-9)
