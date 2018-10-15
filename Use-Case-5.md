@@ -1,3 +1,7 @@
+**Description**
+
+User can choose to view specific locations of a dataset.
+
 **Preconditions**
 
 User is viewing a specific dataset
