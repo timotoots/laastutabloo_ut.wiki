@@ -1,3 +1,7 @@
+**Description**
+
+User can create textviews based on any dataset for illustration or detailing.
+
 **Preconditions**
 
 * User is logged in and has sysadmin privileges
