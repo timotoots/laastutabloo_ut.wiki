@@ -13,7 +13,7 @@ The end result will contain a lot of different data to be easily accessible by t
 7. The application should support saving and loading presets for creating the subsets (from FR. #6). ([UC#7](https://github.com/timotoots/laastutabloo/wiki/Use-Case-7)) 
 8. All data in the application should have standardized location information if at all possible.  
 9. Users should be able to easily select a town/county/area from which to display information. ([UC#5](https://github.com/timotoots/laastutabloo/wiki/Use-Case-5))
-10. The application should support the creation of Textviews from datasets. ([UC#8](https://github.com/timotoots/laastutabloo/wiki/Use-Case-8))
+10. The application should support the creation of Textviews from datasets. ([UC#8](https://github.com/timotoots/laastutabloo/wiki/Use-Case-8))  
   10.1 Users should be able to select/deselect/reorder columns from datasets to create Textviews.  
   10.2 Users should be able to add text (in addition to columns from datasets) to create Textviews.  
 11. The application should support the saving and loading of presets for creating Textviews. ([UC#9](https://github.com/timotoots/laastutabloo/wiki/Use-Case-9))
