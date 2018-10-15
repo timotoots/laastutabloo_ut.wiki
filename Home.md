@@ -13,7 +13,7 @@ The project was proposed by Timo Toots in the context of an artpiece to be displ
 
 * **General links** 
   * [Project architecture](https://github.com/timotoots/laastutabloo/blob/master/laastudata_diagram_v1_A3.pdf)
-  * [Continuous integration](https://travis-ci.com/timotoots/laastutabloo/builds)
+  * [Continuous integration](https://travis-ci.com/timotoots/laastutabloo)
   * [Project proposal](https://courses.cs.ut.ee/MTAT.03.138/2018_fall/uploads/Main/2018Laastutabloo.pdf)
   * [Client meetings](https://github.com/timotoots/laastutabloo/wiki/Client-Meetings)
 
