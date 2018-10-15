@@ -26,10 +26,12 @@ The project was proposed by Timo Toots in the context of an artpiece to be displ
 * **2nd iteration** - Deadline: 15th of October 2017
   * **Scope** - tasks and time estimates for [3rd iteration](https://github.com/timotoots/laastutabloo/wiki/3rd-iteration) and [4th iteration](https://github.com/timotoots/laastutabloo/wiki/4th-iteration) have been added.
   * **Release notes** - To Be Added
+  * [Task estimates](https://github.com/timotoots/laastutabloo/wiki/2nd-iteration)
 
 * **3rd iteration** - Deadline: 12th of November 2018
-
+  * [Task estimates](https://github.com/timotoots/laastutabloo/wiki/3rd-iteration)
 * **Peer review** - Deadline: 26th of November 2018
   * Will be added once peer review happens by 26th of November.
 
 * **4th iteration** - Deadline: 10th of December 2018
+  * [Task estimates](https://github.com/timotoots/laastutabloo/wiki/4th-iteration)
