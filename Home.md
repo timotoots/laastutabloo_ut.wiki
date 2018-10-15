@@ -21,6 +21,7 @@ The project was proposed by Timo Toots in the context of an artpiece to be displ
   * [Functional requirements](https://github.com/timotoots/laastutabloo/wiki/Functional-Requirements)
   * [Non-functional requirements](https://github.com/timotoots/laastutabloo/wiki/Non-Functional-Requirements)
   * [Project plan](https://github.com/timotoots/laastutabloo/wiki/Project-Plan)
+  * [Use cases](https://github.com/timotoots/laastutabloo/wiki/Use-cases)
 
 * **2nd iteration** - Deadline: 15th of October 2017
   * **Scope** - tasks and time estimates for [3rd iteration](https://github.com/timotoots/laastutabloo/wiki/3rd-iteration) and [4th iteration](https://github.com/timotoots/laastutabloo/wiki/4th-iteration) have been added.
