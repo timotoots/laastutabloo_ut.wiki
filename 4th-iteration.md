@@ -1,5 +1,5 @@
 # 4th Iteration
-Deadline: 12th of November 2018  
+Deadline: 10th of December 2018  
 [GitHub milestone](https://github.com/timotoots/laastutabloo/milestone/4)
 
 GitHub issue ID | Assignee | Estimated time
