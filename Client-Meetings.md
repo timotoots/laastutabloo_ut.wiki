@@ -15,7 +15,7 @@ This was the first meeting with the client, so the main topic was the understand
 
 18.10
 
-* Duration: ~1h 20min
+* Duration: ~2h
 * Attendees: Timo Toots, Andri, Bruno, Sander, Anton
 * Discussed plans for the next iteration
 * Agreed on core use cases
