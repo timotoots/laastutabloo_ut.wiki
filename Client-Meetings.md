@@ -28,3 +28,4 @@ This was the first meeting with the client, so the main topic was the understand
 * Discussed completed work in details
 * Made plans for nearby future
 * Made detailed plans for the creation of textviews/queryviews
+* Solved possible problems with users, databases, security, etc.
