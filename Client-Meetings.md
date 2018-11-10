@@ -12,3 +12,11 @@ This was the first meeting with the client, so the main topic was the understand
 * Found the most important datasets
 * The information included in various datasets
 * Went into details of the Non-Functional Requirements
+
+10.11
+
+* Duration: ~1h 15min
+* Attendees: Timo Toots, Andri, Bruno
+* Discussed completed work in details
+* Made plans for nearby future
+* Made detailed plans for the creation of textviews/queryviews
