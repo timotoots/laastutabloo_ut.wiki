@@ -15,7 +15,7 @@ This was the first meeting with the client, so the main topic was the understand
 
 10.11
 
-* Duration: ~1h 15min
+* Duration: ~1h 45min
 * Attendees: Timo Toots, Andri, Bruno
 * Discussed completed work in details
 * Made plans for nearby future
