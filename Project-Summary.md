@@ -22,7 +22,7 @@ As the scope of the project kept changing, not all of the functional requirement
   **Implemented using ckanext-scheming**  
   3.2 The application should display the update interval and the time of last update for each data source. ([UC#3](https://github.com/timotoots/laastutabloo/wiki/Use-Case-3))  
   **Implemented using ckanext-scheming**  
-4. Users should be able to [manually force an update] (https://github.com/timotoots/laastutabloo/labels/Data%20Update) for any data source. ([UC#4](https://github.com/timotoots/laastutabloo/wiki/Use-Case-4))  
+4. Users should be able to [manually force an update](https://github.com/timotoots/laastutabloo/labels/Data%20Update) for any data source. ([UC#4](https://github.com/timotoots/laastutabloo/wiki/Use-Case-4))  
 **Not implemented at this point. The user is still able to manually update by uploading a newer version of the resource data file**  
 5. The application should relay information regarding an update:  
 **As of now, the update information is only accessible in log files**
