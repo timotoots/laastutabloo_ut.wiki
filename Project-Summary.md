@@ -41,6 +41,6 @@ As the scope of the project kept changing, not all of the functional requirement
   10.1 Users should be able to select/deselect/reorder columns from datasets to create Textviews.  
   **Implemented using QueryView**  
   10.2 Users should be able to add text (in addition to columns from datasets) to create Textviews.  
-  **Implemented using QueryView**  
+  **QueryView supports the creation scripts such as custom SQL queries to the database, which can be used to build Textviews**  
 11. The application should support the saving and loading of presets for creating Textviews. ([UC#9](https://github.com/timotoots/laastutabloo/wiki/Use-Case-9))  
 **Not in the final scope**  
