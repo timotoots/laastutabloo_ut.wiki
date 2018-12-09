@@ -43,4 +43,4 @@ As the scope of the project kept changing, not all of the functional requirement
   10.2 Users should be able to add text (in addition to columns from datasets) to create Textviews.  
   **Implemented using QueryView**  
 11. The application should support the saving and loading of presets for creating Textviews. ([UC#9](https://github.com/timotoots/laastutabloo/wiki/Use-Case-9))  
-**Implemented using QueryView**  
+**Not in the final scope**  
